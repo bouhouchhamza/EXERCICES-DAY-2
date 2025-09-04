@@ -3,7 +3,7 @@
 
 int main()
 {
-  float N1 , N2 , N3 , N4 , N5 ;
+   float N1 , N2 , N3 , N4 , N5 ;
   float moyen , total , min , max ;
   printf("veuiller entrer la 1 note:");
   scanf("%f",&N1);
@@ -49,6 +49,12 @@ int main()
   else if(moyen<60){
       printf("votre mention est échec \n  votre moyen est : %f \n",moyen);
   }
+
+   if(moyen>=50){
+        printf("félicitation vous avez réussi");
+   }
+   else
+      printf("malheureusement, vous ne l'avez pas réussi");
 
     return 0;
 }
